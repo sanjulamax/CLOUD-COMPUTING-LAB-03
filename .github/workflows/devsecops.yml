@@ -7,9 +7,6 @@ on:
 jobs:
   build-and-secure:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: savindu-spring # Routes all run steps into your subfolder
 
     steps:
       - name: Checkout Code
