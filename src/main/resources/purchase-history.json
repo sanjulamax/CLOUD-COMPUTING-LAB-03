@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "purchaseDate": "2026-11-14",
+    "itemName": "Wireless Mouse",
+    "quantity": 2,
+    "totalAmount": 5000.00,
+    "currency": "LKR"
+  },
+  {
+    "id": 2,
+    "purchaseDate": "2026-11-12",
+    "itemName": "USB-C Cable",
+    "quantity": 1,
+    "totalAmount": 1500.00,
+    "currency": "LKR"
+  },
+    {
+    "id": 2,
+    "purchaseDate": "2026-11-18",
+    "itemName": "Red Dragon Mechanical Keyboard",
+    "quantity": 1,
+    "totalAmount": 1800.00,
+    "currency": "LKR"
+  }
+]
